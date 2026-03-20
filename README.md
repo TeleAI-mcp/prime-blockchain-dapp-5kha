@@ -1,2 +1,3 @@
-# prime-blockchain-dapp-5kha
-Automated issue comment bot repository
+# Prime Blockchain Dapp 5Kha
+
+Automated issue comment bot repository.
